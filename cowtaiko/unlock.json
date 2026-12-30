@@ -1,0 +1,41 @@
+{
+  "_comment": "Sample unlock data for the public source tree. The real unlock conditions are private and are not included here.",
+  "charts": [
+    {
+      "song": "sample-clear.tja",
+      "conditions": [
+        {
+          "type": "clear",
+          "song": "sample-target.tja"
+        }
+      ]
+    },
+    {
+      "song": "sample-coin.tja",
+      "conditions": [
+        {
+          "type": "coin",
+          "price": 100
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "id": "first_clear",
+      "name": "はじめの一歩",
+      "condition": {
+        "type": "clear",
+        "song": "*"
+      }
+    },
+    {
+      "id": "first_fullcombo",
+      "name": "フルコンボデビュー",
+      "condition": {
+        "type": "fullcombo",
+        "song": "*"
+      }
+    }
+  ]
+}

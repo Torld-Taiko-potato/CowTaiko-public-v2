@@ -1,0 +1,74 @@
+cache
+.cache
+.env
+config.toml
+latest.log
+scores.db
+scores_gen3.db
+*.dll
+bin
+include
+lib
+build
+CowTaiko
+CowTaiko.exe
+CowTaiko.exe
+/.cmake-deps
+/.linux-ffmpeg
+/Skins/*
+/.claude
+.version
+/platform/android/local.properties
+/platform/android/keystore.properties
+/platform/android/yataidon-release.jks
+/platform/android/.gradle/
+/platform/android/app/.cxx/
+/build-android-arm64
+/.android-ffmpeg
+/.android-openssl
+CowTaiko.data
+CowTaiko.html
+CowTaiko.js
+CowTaiko.wasm
+/play.data
+/play-data.js
+/replay.data
+/replay-data.js
+/build-em
+/build-vita
+/build-ios-*
+/.ios-ffmpeg/
+/Songs/14 Favorites/song_list.txt
+/Songs/15 Recently Played/song_list.txt
+
+
+
+
+# CowTaiko local (personal paths)
+/cowtaiko-local/
+/.vs/
+
+# CowTaiko official charts (local copy, separate repo)
+/CowTaikoOfficial/
+
+# CowTaiko story battle songs (local copies of official charts, do not commit)
+/cowtaiko/story-songs/
+
+# CowTaiko public tree: private data must never be committed here
+/cowtaiko/story.cowpack
+/cowtaiko/story-songs/
+/cowtaiko-assets/story/
+/cowtaiko-assets/NijiiroTemp/
+/cowtaiko-local/
+/CowTaikoOfficial/
+*.cowpack
+/build-linux/
+/a.out
+
+# Internal separation manifest (contains spoiler names; do not publish)
+/PUBLIC_TREE_MANIFEST.md
+
+# .cowpack key written by the installer / local passphrase (never commit)
+/cowtaiko/cowpack.key
+/cowpack.key
+/.cowpack-passphrase.local

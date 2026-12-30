@@ -1,0 +1,93 @@
+{
+  "_comment": "Sample story data for the public source tree. The real story data (chapters, dialogue, songs) is private and is not included here. This file only shows the data format with a minimal one-chapter example.",
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "サンプル編",
+      "subtitle": "サンプル",
+      "chapters": [
+        1
+      ],
+      "unlocked": true,
+      "background": "story/map_bg",
+      "synopsis": [
+        "これはサンプルストーリーです。",
+        "演奏バトルで進むモードの最小構成を示します。"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "サンプル章",
+      "nodes": [
+        {
+          "id": 0,
+          "type": "dialogue",
+          "title": "サンプル地点1",
+          "mapX": 0.2,
+          "mapY": 0.7,
+          "next": 1,
+          "lines": [
+            {
+              "speaker": "ナレーション",
+              "text": "サンプルストーリーへようこそ。"
+            },
+            {
+              "speaker": "相棒",
+              "text": "演奏バトルで進むモードの例だよ。"
+            },
+            {
+              "speaker": "player",
+              "text": "やってみるドン！"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "type": "battle",
+          "title": "サンプル地点2",
+          "mapX": 0.5,
+          "mapY": 0.6,
+          "next": 2,
+          "enemy": "サンプルの敵",
+          "enemyHp": 100,
+          "difficulty": 1,
+          "exp": 10,
+          "coins": 10,
+          "song": "Songs/Sample/sample.tja",
+          "winCondition": {
+            "type": "hp"
+          },
+          "lines": [
+            {
+              "speaker": "サンプルの敵",
+              "text": "演奏で勝負だ！"
+            }
+          ],
+          "winLines": [
+            {
+              "speaker": "サンプルの敵",
+              "text": "まいった！"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "type": "goal",
+          "title": "サンプル地点3",
+          "mapX": 0.8,
+          "mapY": 0.7,
+          "next": -1,
+          "clearChapter": 1,
+          "lines": [
+            {
+              "speaker": "ナレーション",
+              "text": "サンプルはここまで。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
